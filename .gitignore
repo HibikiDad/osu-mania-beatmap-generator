@@ -1,0 +1,23 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ---- 虛擬環境 ----
+.venv/
+venv/
+env/
+
+# ---- 編輯器 / 系統 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- 資料集內容（保留資料夾結構，但不追蹤大量資料檔）----
+Dataset/Raw_Beatmaps_Dataset/*
+Dataset/Processed_Dataset/audio_slices/*
+Dataset/Processed_Dataset/matrix_slices/*
+Dataset/Processed_Dataset/mert_features/*
+!**/.gitkeep
